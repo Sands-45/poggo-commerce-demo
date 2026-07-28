@@ -52,7 +52,7 @@
     "@medusajs/tax": "preview",
     "@medusajs/user": "preview",
     "@medusajs/workflow-engine-inmemory": "preview",
-    "express": "^4.17.2"
+    "express": "^4.22.2"
   },
   "devDependencies": {
     "@medusajs/medusa-cli": "preview",
